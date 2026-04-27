@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Test-File-1.993.tar.gz",
+      "gost12": "bf5290a55aaf6fa22fc3f624242b77bbaf7ecbd8a41dd81652cf3337d72a44a5",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Test-File-1.993.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/B/BD/BDFOY/Test-File-1.993.tar.gz",
+      "sha256": "ef2ffe1aaec7b42d874ad411ec647547b9b9bc2f5fb93e49e3399488456afc7a",
+      "size": 34406,
+      "token": "https://cpan.metacpan.org/authors/id/B/BD/BDFOY/Test-File-1.993.tar.gz",
+      "wanted": "Test-File-1.993.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Test-File",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.993-1",
+    "name": "perl-Test-File",
+    "release": "1",
+    "version": "1.993"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Test-File.spec",
+    "gost12": "8f5243ad2c13f4b7c506e29765198c86466893590d9176a51446167309c6b88e",
+    "preprocessed_sha256": "5bdc2be28aceaf5a8c846ec372e8d9ed2dc0b991a8726564504c385d749858a5",
+    "sha256": "c49c7d232ca7857ca22caac020e0fbb4908df9ab079f1860e21ebfb7d78c0c69"
+  }
+}

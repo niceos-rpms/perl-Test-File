@@ -1,0 +1,101 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-test-file:perl-test-file:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "perl",
+      "perl(ExtUtils::MakeMaker)",
+      "perl(Test::utf8) >= 1.02"
+    ],
+    "Requires": [
+      "perl",
+      "perl(:MODULE_COMPAT_5.38.2)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Test-File@1.993-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "1c5823a07df5ef6039e8b7867741c534a2093a89d8c1852538ecf3c87721085f",
+  "metadata_format": 2,
+  "package_dir": "perl-Test-File",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Test-File.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Test-File-1.993.tar.gz",
+        "gost12": "bf5290a55aaf6fa22fc3f624242b77bbaf7ecbd8a41dd81652cf3337d72a44a5",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Test-File-1.993.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/B/BD/BDFOY/Test-File-1.993.tar.gz",
+        "sha256": "ef2ffe1aaec7b42d874ad411ec647547b9b9bc2f5fb93e49e3399488456afc7a",
+        "size": 34406,
+        "token": "https://cpan.metacpan.org/authors/id/B/BD/BDFOY/Test-File-1.993.tar.gz",
+        "wanted": "Test-File-1.993.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.993-1",
+    "gost12": "8f5243ad2c13f4b7c506e29765198c86466893590d9176a51446167309c6b88e",
+    "license": "Artistic-2.0",
+    "name_tag": "perl-Test-File",
+    "preprocessed_sha256": "5bdc2be28aceaf5a8c846ec372e8d9ed2dc0b991a8726564504c385d749858a5",
+    "release": "1",
+    "sha256": "c49c7d232ca7857ca22caac020e0fbb4908df9ab079f1860e21ebfb7d78c0c69",
+    "summary": "Testing file and directory attributes in Perl",
+    "url": "https://metacpan.org/pod/Test::File",
+    "version": "1.993"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

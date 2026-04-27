@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/pod/Test::File"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-2.0"
+          }
+        }
+      ],
+      "name": "perl-Test-File",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Test-File"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.993-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c49c7d232ca7857ca22caac020e0fbb4908df9ab079f1860e21ebfb7d78c0c69"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "1c5823a07df5ef6039e8b7867741c534a2093a89d8c1852538ecf3c87721085f"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Test-File@1.993-1",
+      "type": "library",
+      "version": "1.993-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ef2ffe1aaec7b42d874ad411ec647547b9b9bc2f5fb93e49e3399488456afc7a"
+        }
+      ],
+      "name": "Test-File-1.993.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/B/BD/BDFOY/Test-File-1.993.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Test-File-1.993.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/pod/Test::File"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-2.0"
+          }
+        }
+      ],
+      "name": "perl-Test-File",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Test-File"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.993-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c49c7d232ca7857ca22caac020e0fbb4908df9ab079f1860e21ebfb7d78c0c69"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "1c5823a07df5ef6039e8b7867741c534a2093a89d8c1852538ecf3c87721085f"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Test-File@1.993-1",
+      "type": "library",
+      "version": "1.993-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
